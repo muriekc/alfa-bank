@@ -1,0 +1,221 @@
+/* ===== АДАПТИВЫ ДЛЯ ПЛАНШЕТОВ (768px - 1024px) ===== */
+@media (max-width: 1024px) {
+  .nav-wrapper {
+    max-width: 960px;
+    padding: 0 20px;
+  }
+
+  .nav-left {
+    gap: 16px;
+  }
+
+  .nav-menu div {
+    padding: 0 12px;
+    font-size: 14px;
+  }
+
+  .screen1 {
+    max-width: 960px;
+    gap: 16px;
+  }
+
+  .block {
+    padding: 16px;
+    font-size: 3vw;
+  }
+
+  .block2 {
+    max-width: 960px;
+    padding: 0 20px;
+  }
+
+  .bl2 {
+    gap: 20px;
+  }
+
+  .card {
+    width: 220px;
+    height: 260px;
+  }
+}
+
+/* ===== АДАПТИВЫ ДЛЯ МОБИЛЬНЫХ (до 768px) ===== */
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 80px;
+  }
+
+  body {
+    padding: 90px 0 40px;
+  }
+
+  /* Адаптивная навигация */
+  .nav-wrapper {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 16px;
+  }
+
+  .nav-left {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .nav-menu {
+    gap: 4px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+
+  .nav-menu div {
+    padding: 0 10px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .cta-button {
+    width: 100%;
+    max-width: 200px;
+    font-size: 14px;
+  }
+
+  /* Адаптивная сетка screen1 */
+  .screen1 {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 16px;
+  }
+
+  .block {
+    min-height: 180px;
+    font-size: 5vw;
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .f1 {
+    order: 1;
+  }
+  .f2 {
+    order: 2;
+  }
+  .f3 {
+    order: 3;
+  }
+  .f4 {
+    order: 4;
+  }
+  .f5 {
+    order: 5;
+  }
+
+  /* screen2 адаптив */
+  .screen2 {
+    margin-top: 60px;
+    height: auto;
+    min-height: auto;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .block2 {
+    height: auto;
+    padding: 30px 16px;
+    gap: 25px;
+  }
+
+  .bl1 {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .bl1 > p {
+    font-size: 24px;
+    font-weight: bold;
+  }
+
+  .scr2text {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .scr2text p {
+    font-size: 14px;
+  }
+
+  .bl2 {
+    gap: 16px;
+  }
+
+  .card {
+    width: calc(50% - 8px);
+    min-width: 140px;
+    height: 220px;
+    font-size: 16px;
+  }
+
+  .card p {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+
+/* ===== МАЛЕНЬКИЕ МОБИЛЬНЫЕ (до 480px) ===== */
+@media (max-width: 480px) {
+  .nav-menu div {
+    font-size: 10px;
+    padding: 0 8px;
+  }
+
+  .cta-button {
+    font-size: 12px;
+    padding: 0 12px;
+    max-width: 160px;
+  }
+
+  .block {
+    min-height: 150px;
+    font-size: 6vw;
+    padding: 14px;
+  }
+
+  .card {
+    width: 100%;
+    height: 200px;
+  }
+
+  .scr2text p {
+    font-size: 12px;
+  }
+
+  .bl1 > p {
+    font-size: 20px;
+  }
+}
+
+/* ===== БОЛЬШИЕ ЭКРАНЫ (от 1400px) ===== */
+@media (min-width: 1400px) {
+  .nav-wrapper,
+  .screen1,
+  .block2 {
+    max-width: 1300px;
+  }
+
+  .screen1 {
+    grid-template-rows: repeat(4, 160px);
+    gap: 28px;
+  }
+
+  .block {
+    font-size: 1.8vw;
+  }
+
+  .card {
+    width: 290px;
+    height: 340px;
+  }
+}
