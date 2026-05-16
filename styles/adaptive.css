@@ -1,4 +1,3 @@
-/* ===== АДАПТИВЫ ДЛЯ ПЛАНШЕТОВ (768px - 1024px) ===== */
 @media (max-width: 1024px) {
   .nav-wrapper {
     max-width: 960px;
@@ -39,7 +38,6 @@
   }
 }
 
-/* ===== АДАПТИВЫ ДЛЯ МОБИЛЬНЫХ (до 768px) ===== */
 @media (max-width: 768px) {
   :root {
     --nav-height: 80px;
@@ -49,7 +47,6 @@
     padding: 90px 0 40px;
   }
 
-  /* Адаптивная навигация */
   .nav-wrapper {
     flex-direction: column;
     gap: 10px;
@@ -81,7 +78,6 @@
     font-size: 14px;
   }
 
-  /* Адаптивная сетка screen1 */
   .screen1 {
     display: flex;
     flex-direction: column;
@@ -112,7 +108,6 @@
     order: 5;
   }
 
-  /* screen2 адаптив */
   .screen2 {
     margin-top: 60px;
     height: auto;
@@ -164,7 +159,6 @@
   }
 }
 
-/* ===== МАЛЕНЬКИЕ МОБИЛЬНЫЕ (до 480px) ===== */
 @media (max-width: 480px) {
   .nav-menu div {
     font-size: 10px;
@@ -197,7 +191,6 @@
   }
 }
 
-/* ===== БОЛЬШИЕ ЭКРАНЫ (от 1400px) ===== */
 @media (min-width: 1400px) {
   .nav-wrapper,
   .screen1,
